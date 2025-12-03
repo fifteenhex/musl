@@ -88,3 +88,7 @@ static inline long __syscall6(long n, long a, long b, long c, long d, long e, lo
 }
 
 #define SYSCALL_IPC_BROKEN_MODE
+
+#define VDSO_USEFUL
+#define VDSO_GET_THREAD_AREA_SYM "__vdso_get_thread_area"
+#define VDSO_GET_THREAD_AREA_VER "LINUX_5.10"
